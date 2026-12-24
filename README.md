@@ -1,23 +1,13 @@
-# E3VB
+# DLVB-E3
 
-E3VB predicts relative valence-bond (VB) structure weights using a
+DLVB-E3 predicts relative valence-bond (VB) structure weights using a
 structure-conditioned E(3)-equivariant graph neural network.
 
 > Initial code release. Model weights, dataset, split files and example inputs
 > are not included. The license and additional reproducibility materials are
 > subject to further review.
 
-## Layout
-
-- `model/`: neural network modules.
-- `data/`: VB input parsing, graph construction and batching.
-- `utils/`: configuration, checkpoint and training utilities.
-- `main.py`: training and evaluation entry point.
-- `scripts/predict.py`: prediction from an XMO file or XMI/STR pair.
-- `configs/main.yaml`: configuration for the paper's main E3VB model.
-- `configs/acenes.yaml`: configuration for the linear-acene E3VB model.
-
-The two configurations correspond to different molecule-level partitions and
+The main and linear-acene configurations correspond to different molecule-level partitions and
 model checkpoints. Their scientific parameters are retained from the original
 experiments; local filesystem paths have been replaced with relative paths.
 Split files and checkpoints are not currently included.
